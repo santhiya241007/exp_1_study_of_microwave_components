@@ -204,7 +204,7 @@ A short section of waveguide with a probe transition to coax mounted on the broa
 3. Know the basic principle of operation and the functional block diagram of each instrument.
 4. Note the facilities provided and the limitations of the equipment, if any.
 5. Know the initial settings of the controls before switching on the supply.
-6. Note the precautions to be taken while carrying out measurements.
+6. Note the precautions to be taken while carrying out measurements  .
 
 
 
